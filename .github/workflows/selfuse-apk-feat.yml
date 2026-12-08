@@ -1,6 +1,9 @@
 name: Self-Use APK SuperLyric
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - feat/superlyric
 jobs:
   build:
     runs-on: ubuntu-latest
